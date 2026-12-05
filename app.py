@@ -27,7 +27,7 @@ ANGGOTA = [("Nama Anggota", "NIM", "Peran"),
            ("Aditya Raharja", "04231003", "Peran"),
            ("Dirgantara Satria Putra", "04231024", "Peran"),
            ("Dwi Vera Anggreani", "04231026", "Peran"),
-           ("M. Aji Kurniawani", "04231051", "Peran")]
+           ("M. Aji Kurniawanan", "04231051", "Peran")]
 # ----------------------------------------------------------------------------------
 
 ART = Path(__file__).resolve().parent / "artifacts"
