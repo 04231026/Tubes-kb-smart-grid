@@ -23,10 +23,11 @@ st.set_page_config(page_title="Kestabilan Smart Grid", page_icon="⚡", layout="
 # ---------------------------------------------------------------- isi bagian ini
 JUDUL = "Smart Grid Stability Assessment: Hybrid AI (GA + PSO + NN + Fuzzy)"
 KELOMPOK = "Kelompok A2 | TE2514031 Tugas Besar Kecerdasan Buatan | Gasal 2026/2027"
-ANGGOTA = [("Dwi Vera Anggreani", "04231026", "Peran"),
-           ("Nama anggota 1", "NIM", "Peran"),
-           ("Nama anggota 2", "NIM", "Peran"),
-           ("Nama anggota 3", "NIM", "Peran")]
+ANGGOTA = [("Nama Anggota", "NIM", "Peran"),
+           ("Aditya Raharja", "04231003", "Peran"),
+           ("Dirgantara Satria Putra", "04231024", "Peran"),
+           ("Dwi Vera Anggreani", "04231026", "Peran"),
+           ("M. Aji Kurniawani", "04231051", "Peran")]
 # ----------------------------------------------------------------------------------
 
 ART = Path(__file__).resolve().parent / "artifacts"
