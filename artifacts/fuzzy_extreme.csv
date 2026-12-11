@@ -1,9 +1,0 @@
-skenario,p,ketidakpastian,tau,skor,kategori,harapan,sesuai
-"p = 0, ketidakpastian 0, tau minimum (0,5)",0.0,0.0,0.5,11.116310372129849,Secure,Secure,True
-"p = 0, ketidakpastian 0, tau maksimum (10)",0.0,0.0,10.0,11.116310372129849,Secure,Secure,True
-"p = 1, ketidakpastian 0, tau minimum (0,5)",1.0,0.0,0.5,65.33333333333333,Unstable,Unstable,True
-"p = 1, ketidakpastian 0, tau maksimum (10)",1.0,0.0,10.0,89.81636045494314,Critical,Critical,True
-"p = 1, ketidakpastian tinggi, tau maksimum",1.0,0.3,10.0,38.0,Alert,Alert,True
-"p = 0, ketidakpastian tinggi",0.0,0.3,5.245467668841613,38.0,Alert,Alert,True
-"p = 0,5, ketidakpastian 0, tau sedang",0.5,0.0,5.245467668841613,39.53335487146167,Alert,Alert,True
-"p = 0,5, ketidakpastian tinggi, tau sedang",0.5,0.3,5.245467668841613,37.99999999999999,Alert,Alert,True

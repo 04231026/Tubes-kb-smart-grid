@@ -1,7 +1,0 @@
-No,JIKA probabilitas,DAN ketidakpastian,DAN tau rata-rata,MAKA risiko
-1,rendah,rendah,*,Secure
-2,rendah,tinggi,*,Alert
-3,sedang,*,*,Alert
-4,tinggi,tinggi,*,Alert
-5,tinggi,rendah,cepat atau sedang,Unstable
-6,tinggi,rendah,lambat,Critical
