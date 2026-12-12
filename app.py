@@ -24,7 +24,7 @@ st.set_page_config(page_title="Kestabilan Smart Grid", page_icon="⚡", layout="
 JUDUL = "Smart Grid Stability Assessment: Hybrid AI (GA + PSO + NN + Fuzzy)"
 KELOMPOK = "Kelompok A2 | TE2514031 Tugas Besar Kecerdasan Buatan | Gasal 2026/2027"
 ANGGOTA = [("Nama Anggota", "NIM", "Peran"),
-           ("Aditya Raharja", "04231003", "Mengerjakan PSO dan evaluasi nilai eror (RMSE,MAE, F1 dan R2)",
+           ("Aditya Raharja", "04231003", "Mengerjakan PSO dan evaluasi nilai eror RMSE,MAE, F1 dan R2)",
            ("Dirgantara Satria Putra", "04231024", "Mengerjakan MLP"),
            ("Dwi Vera Anggreani", "04231026", "Mengerjakan cleaning data, pembagian data, fitur GA dan streamlit"),
            ("M. Aji Kurniawan", "04231051", "Mengerjakan Fuzzy mamdani")]
