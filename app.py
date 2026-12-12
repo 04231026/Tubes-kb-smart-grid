@@ -26,7 +26,7 @@ KELOMPOK = "Kelompok A2 | TE2514031 Tugas Besar Kecerdasan Buatan | Gasal 2026/2
 ANGGOTA = [("Nama Anggota", "NIM", "Peran"),
            ("Aditya Raharja", "04231003", "Mengerjakan PSO dan evaluasi nilai eror RMSE, MAE, F1 dan R2"),
            ("Dirgantara Satria Putra", "04231024", "Mengerjakan MLP"),
-           ("Dwi Vera Anggreani", "04231026", "Mengerjakan cleaning data, ..."),
+           ("Dwi Vera Anggreani", "04231026", "Mengerjakan cleaning data, GA dan Streamlit"),
            ("M. Aji Kurniawan", "04231051", "Mengerjakan Fuzzy mamdani")
           ]
 # ----------------------------------------------------------------------------------
